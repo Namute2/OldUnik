@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Piano Tiles V2</string>
+
+<!--    Buttons-->
+    <string name="btn_start_string">START</string>
+    <string name="btn_cancel_string">CANCEL</string>
+
+    <string name="btn_exit_string">EXIT</string>
+    <string name="btn_highscore_string">High Scores</string>
+    <string name="btn_highscore_reset">Reset All</string>
+    <string name="btn_back">Back</string>
+
+    <string name="btn_playagain">Play Again</string>
+    <string name="btn_mainmenu">Main Menu</string>
+
+<!--    Modes-->
+    <string name="btn_classic_string">Classic</string>
+    <string name="btn_arcade_string">Arcade</string>
+    <string name="btn_raining_string">Raining</string>
+    <string name="btn_tilt_string">Tilt</string>
+
+<!--    Text Views-->
+    <string name="tv_goals_title_string">Goals</string>
+    <string name="tv_goals_string">...</string>
+
+    <string name="res_score">Score : </string>
+    <string name="res_highscore">High Score : </string>
+
+<!--    Description-->
+    <string name="desc_classic">
+        The tiles move as you click them!
+    </string>
+    <string name="desc_arcade">
+        The tiles move without clicking!
+    </string>
+    <string name="desc_raining">
+        The tiles move at different speeds!
+    </string>
+    <string name="desc_tilt">
+        Instead of clicking tilt the phone to move the ball!
+    </string>
+
+<!--    Result Message-->
+    <string name="res_win">Congratulations!</string>
+    <string name="res_lose">Game Over</string>
+
+<!--    Pause Dialog-->
+    <string name="tv_pause_text">GAME PAUSED</string>
+    <string name="btn_pause_icon">| |</string>
+    <string name="btn_resume_text">resume</string>
+    <string name="btn_exit_text">exit</string>
+
+<!--    <string name=""></string>   -->
+</resources>

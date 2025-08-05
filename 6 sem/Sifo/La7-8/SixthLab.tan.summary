@@ -1,0 +1,66 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 9.810 ns
+From           : address[3]
+To             : Cashe:inst|String:inst23|lpm_dff0:inst1|lpm_ff:lpm_ff_component|dffs[0]
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 11.345 ns
+From           : Cashe:inst|lpm_counter2:inst41|lpm_counter:lpm_counter_component|cntr_joi:auto_generated|safe_q[1]
+To             : output_data[3]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case tpd
+Slack          : N/A
+Required Time  : None
+Actual Time    : 14.508 ns
+From           : address[3]
+To             : output_data[3]
+From Clock     : --
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : -2.453 ns
+From           : write_data[3]
+To             : Cashe:inst|lpm_dff0:inst117|lpm_ff:lpm_ff_component|dffs[3]
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 144.82 MHz ( period = 6.905 ns )
+From           : Cashe:inst|lpm_counter2:inst41|lpm_counter:lpm_counter_component|cntr_joi:auto_generated|safe_q[1]
+To             : Cashe:inst|String:inst23|lpm_dff0:inst1|lpm_ff:lpm_ff_component|dffs[0]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 0
+
+--------------------------------------------------------------------------------------
+

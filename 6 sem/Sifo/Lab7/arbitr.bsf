@@ -1,0 +1,148 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 152 240)
+	(text "arbitr" (rect 5 0 34 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 208 25 220)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 15 14)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 27 36 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "BR1" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "BR1" (rect 21 43 44 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "BR2" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "BR2" (rect 21 59 44 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "BR3" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "BR3" (rect 21 75 44 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "BR4" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "BR4" (rect 21 91 44 105)(font "Arial" (font_size 8)))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "BR5" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "BR5" (rect 21 107 44 121)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "BBSY" (rect 0 0 34 14)(font "Arial" (font_size 8)))
+		(text "BBSY" (rect 21 123 55 137)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 136 32)
+		(output)
+		(text "PR0[2..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "PR0[2..0]" (rect 65 27 115 41)(font "Arial" (font_size 8)))
+		(line (pt 136 32)(pt 120 32)(line_width 3))
+	)
+	(port
+		(pt 136 48)
+		(output)
+		(text "PR1[2..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "PR1[2..0]" (rect 65 43 115 57)(font "Arial" (font_size 8)))
+		(line (pt 136 48)(pt 120 48)(line_width 3))
+	)
+	(port
+		(pt 136 64)
+		(output)
+		(text "PR2[2..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "PR2[2..0]" (rect 65 59 115 73)(font "Arial" (font_size 8)))
+		(line (pt 136 64)(pt 120 64)(line_width 3))
+	)
+	(port
+		(pt 136 80)
+		(output)
+		(text "PR3[2..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "PR3[2..0]" (rect 65 75 115 89)(font "Arial" (font_size 8)))
+		(line (pt 136 80)(pt 120 80)(line_width 3))
+	)
+	(port
+		(pt 136 96)
+		(output)
+		(text "PR4[2..0]" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "PR4[2..0]" (rect 65 91 115 105)(font "Arial" (font_size 8)))
+		(line (pt 136 96)(pt 120 96)(line_width 3))
+	)
+	(port
+		(pt 136 112)
+		(output)
+		(text "BG1" (rect 0 0 24 14)(font "Arial" (font_size 8)))
+		(text "BG1" (rect 91 107 115 121)(font "Arial" (font_size 8)))
+		(line (pt 136 112)(pt 120 112)(line_width 1))
+	)
+	(port
+		(pt 136 128)
+		(output)
+		(text "BG2" (rect 0 0 24 14)(font "Arial" (font_size 8)))
+		(text "BG2" (rect 91 123 115 137)(font "Arial" (font_size 8)))
+		(line (pt 136 128)(pt 120 128)(line_width 1))
+	)
+	(port
+		(pt 136 144)
+		(output)
+		(text "BG3" (rect 0 0 24 14)(font "Arial" (font_size 8)))
+		(text "BG3" (rect 91 139 115 153)(font "Arial" (font_size 8)))
+		(line (pt 136 144)(pt 120 144)(line_width 1))
+	)
+	(port
+		(pt 136 160)
+		(output)
+		(text "BG4" (rect 0 0 24 14)(font "Arial" (font_size 8)))
+		(text "BG4" (rect 91 155 115 169)(font "Arial" (font_size 8)))
+		(line (pt 136 160)(pt 120 160)(line_width 1))
+	)
+	(port
+		(pt 136 176)
+		(output)
+		(text "BG5" (rect 0 0 24 14)(font "Arial" (font_size 8)))
+		(text "BG5" (rect 91 171 115 185)(font "Arial" (font_size 8)))
+		(line (pt 136 176)(pt 120 176)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 120 208)(line_width 1))
+	)
+)

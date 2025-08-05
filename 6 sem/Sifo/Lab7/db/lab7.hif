@@ -1,0 +1,6235 @@
+Quartus II
+Version 9.1 Build 222 10/21/2009 SJ Web Edition
+7
+3500
+OFF
+OFF
+OFF
+ON
+ON
+ON
+FV_OFF
+Level2
+0
+0
+VRSM_ON
+VHSM_ON
+0
+-- Start Library Paths --
+-- End Library Paths --
+-- Start VHDL Libraries --
+-- End VHDL Libraries --
+# entity
+lpm_decode
+# storage
+db|lab7.(3).cnf
+db|lab7.(3).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+4
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_p7f
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+decode_p7f
+# storage
+db|lab7.(4).cnf
+db|lab7.(4).cnf
+# case_insensitive
+# source_file
+db|decode_p7f.tdf
+1f25a54cf848a519645cb9d38745bac
+7
+# used_port {
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(6).cnf
+db|lab7.(6).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_m8j
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+datab7
+-1
+1
+datab6
+-1
+1
+datab5
+-1
+1
+datab4
+-1
+1
+datab3
+-1
+1
+datab1
+-1
+1
+datab2
+-1
+2
+datab0
+-1
+2
+}
+# hierarchies {
+arbitr:inst4|lpm_compare3:inst16|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_m8j
+# storage
+db|lab7.(7).cnf
+db|lab7.(7).cnf
+# case_insensitive
+# source_file
+db|cmpr_m8j.tdf
+88cdbdd7db275f48c77b4432897699
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_compare3:inst16|lpm_compare:lpm_compare_component|cmpr_m8j:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter1
+# storage
+db|lab7.(8).cnf
+db|lab7.(8).cnf
+# case_insensitive
+# source_file
+lpm_counter1.tdf
+1fa302d3ef37afd36ce5ded5acf145
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# hierarchies {
+arbitr:inst4|lpm_counter1:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter
+# storage
+db|lab7.(9).cnf
+db|lab7.(9).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_counter.tdf
+ea80917e5f6a67b6043b433538e1f4b
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+UP
+PARAMETER_UNKNOWN
+USR
+LPM_MODULUS
+0
+PARAMETER_UNKNOWN
+DEF
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_PORT_UPDOWN
+PORT_UNUSED
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+NOT_GATE_PUSH_BACK
+ON
+NOT_GATE_PUSH_BACK
+USR
+CARRY_CNT_EN
+SMART
+PARAMETER_UNKNOWN
+DEF
+LABWIDE_SCLR
+ON
+PARAMETER_UNKNOWN
+DEF
+USE_NEW_VERSION
+TRUE
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+cntr_04i
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_counter1:inst|lpm_counter:lpm_counter_component
+slave:inst5|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+slave:inst6|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+slave:inst7|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+slave:inst8|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+slave:inst9|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+slave:inst11|lpm_counter3:inst6|lpm_counter:lpm_counter_component
+}
+# macro_sequence
+
+# end
+# entity
+cntr_04i
+# storage
+db|lab7.(10).cnf
+db|lab7.(10).cnf
+# case_insensitive
+# source_file
+db|cntr_04i.tdf
+8fccdc3531b4df3519b5c20a06f8ba2
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_counter1:inst|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst5|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst6|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst7|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst8|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst9|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+slave:inst11|lpm_counter3:inst6|lpm_counter:lpm_counter_component|cntr_04i:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(12).cnf
+db|lab7.(12).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+3
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(13).cnf
+db|lab7.(13).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+3
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_074
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result1
+-1
+3
+result0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(15).cnf
+db|lab7.(15).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+1
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(16).cnf
+db|lab7.(16).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+1
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_u64
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result1
+-1
+3
+result0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(18).cnf
+db|lab7.(18).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+2
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q1
+-1
+3
+q0
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(19).cnf
+db|lab7.(19).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+2
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+2
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_v64
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result1
+-1
+3
+result0
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter0
+# storage
+db|lab7.(21).cnf
+db|lab7.(21).cnf
+# case_insensitive
+# source_file
+lpm_counter0.tdf
+446a996324e2dac0964b4260e5baa18e
+7
+# used_port {
+sclr
+-1
+3
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter
+# storage
+db|lab7.(22).cnf
+db|lab7.(22).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_counter.tdf
+ea80917e5f6a67b6043b433538e1f4b
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+UP
+PARAMETER_UNKNOWN
+USR
+LPM_MODULUS
+0
+PARAMETER_UNKNOWN
+DEF
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_PORT_UPDOWN
+PORT_UNUSED
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+NOT_GATE_PUSH_BACK
+ON
+NOT_GATE_PUSH_BACK
+USR
+CARRY_CNT_EN
+SMART
+PARAMETER_UNKNOWN
+DEF
+LABWIDE_SCLR
+ON
+PARAMETER_UNKNOWN
+DEF
+USE_NEW_VERSION
+TRUE
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+cntr_i4i
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+sclr
+-1
+3
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+cntr_i4i
+# storage
+db|lab7.(23).cnf
+db|lab7.(23).cnf
+# case_insensitive
+# source_file
+db|cntr_i4i.tdf
+70ead495a932728496388e9bcb72b7a5
+7
+# used_port {
+sclr
+-1
+3
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri1
+# storage
+db|lab7.(24).cnf
+db|lab7.(24).cnf
+# case_insensitive
+# source_file
+lpm_bustri1.tdf
+b28f56568bbe4e59b97752c26766fa
+7
+# used_port {
+tridata0
+-1
+3
+enabledt
+-1
+3
+data
+-1
+2
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+master:inst|lpm_bustri1:inst7
+master:inst1|lpm_bustri1:inst7
+master:inst2|lpm_bustri1:inst7
+master:inst3|lpm_bustri1:inst7
+master:inst10|lpm_bustri1:inst7
+slave:inst5|lpm_bustri1:inst12
+slave:inst6|lpm_bustri1:inst12
+slave:inst7|lpm_bustri1:inst12
+slave:inst8|lpm_bustri1:inst12
+slave:inst9|lpm_bustri1:inst12
+slave:inst11|lpm_bustri1:inst12
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri
+# storage
+db|lab7.(25).cnf
+db|lab7.(25).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_bustri.tdf
+9e81b53c45b3aeaef540b95aa6d11233
+7
+# user_parameter {
+LPM_WIDTH
+1
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+tridata0
+-1
+3
+enabledt
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_bustri1:inst7|lpm_bustri:lpm_bustri_component
+master:inst1|lpm_bustri1:inst7|lpm_bustri:lpm_bustri_component
+master:inst2|lpm_bustri1:inst7|lpm_bustri:lpm_bustri_component
+master:inst3|lpm_bustri1:inst7|lpm_bustri:lpm_bustri_component
+master:inst10|lpm_bustri1:inst7|lpm_bustri:lpm_bustri_component
+slave:inst5|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+slave:inst6|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+slave:inst7|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+slave:inst8|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+slave:inst9|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+slave:inst11|lpm_bustri1:inst12|lpm_bustri:lpm_bustri_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri4
+# storage
+db|lab7.(26).cnf
+db|lab7.(26).cnf
+# case_insensitive
+# source_file
+lpm_bustri4.tdf
+fa445f617add59b749f29842802aa755
+7
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+master:inst|lpm_bustri4:inst9
+master:inst|lpm_bustri4:inst
+master:inst1|lpm_bustri4:inst9
+master:inst1|lpm_bustri4:inst
+master:inst2|lpm_bustri4:inst9
+master:inst2|lpm_bustri4:inst
+master:inst3|lpm_bustri4:inst9
+master:inst3|lpm_bustri4:inst
+master:inst10|lpm_bustri4:inst9
+master:inst10|lpm_bustri4:inst
+slave:inst5|lpm_bustri4:inst5
+slave:inst6|lpm_bustri4:inst5
+slave:inst7|lpm_bustri4:inst5
+slave:inst8|lpm_bustri4:inst5
+slave:inst9|lpm_bustri4:inst5
+slave:inst11|lpm_bustri4:inst5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri
+# storage
+db|lab7.(27).cnf
+db|lab7.(27).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_bustri.tdf
+9e81b53c45b3aeaef540b95aa6d11233
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+tridata7
+-1
+3
+tridata6
+-1
+3
+tridata5
+-1
+3
+tridata4
+-1
+3
+tridata3
+-1
+3
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_bustri4:inst9|lpm_bustri:lpm_bustri_component
+master:inst|lpm_bustri4:inst|lpm_bustri:lpm_bustri_component
+master:inst1|lpm_bustri4:inst9|lpm_bustri:lpm_bustri_component
+master:inst1|lpm_bustri4:inst|lpm_bustri:lpm_bustri_component
+master:inst2|lpm_bustri4:inst9|lpm_bustri:lpm_bustri_component
+master:inst2|lpm_bustri4:inst|lpm_bustri:lpm_bustri_component
+master:inst3|lpm_bustri4:inst9|lpm_bustri:lpm_bustri_component
+master:inst3|lpm_bustri4:inst|lpm_bustri:lpm_bustri_component
+master:inst10|lpm_bustri4:inst9|lpm_bustri:lpm_bustri_component
+master:inst10|lpm_bustri4:inst|lpm_bustri:lpm_bustri_component
+slave:inst5|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+slave:inst6|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+slave:inst7|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+slave:inst8|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+slave:inst9|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+slave:inst11|lpm_bustri4:inst5|lpm_bustri:lpm_bustri_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(28).cnf
+db|lab7.(28).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+1
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_k84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_constant:inst4
+master:inst|lpm_constant:inst2
+master:inst3|lpm_constant:inst4
+slave:inst5|lpm_constant:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(30).cnf
+db|lab7.(30).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+2
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_l84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+master:inst1|lpm_constant:inst4
+master:inst1|lpm_constant:inst2
+master:inst10|lpm_constant:inst4
+slave:inst6|lpm_constant:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(32).cnf
+db|lab7.(32).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+3
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_m84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+master:inst2|lpm_constant:inst4
+master:inst2|lpm_constant:inst2
+slave:inst7|lpm_constant:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare0
+# storage
+db|lab7.(34).cnf
+db|lab7.(34).cnf
+# case_insensitive
+# source_file
+lpm_compare0.tdf
+49719ae77b30fec4681ed974ee412
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+slave:inst5|lpm_compare0:inst3
+slave:inst6|lpm_compare0:inst3
+slave:inst7|lpm_compare0:inst3
+slave:inst8|lpm_compare0:inst3
+slave:inst9|lpm_compare0:inst3
+slave:inst11|lpm_compare0:inst3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(35).cnf
+db|lab7.(35).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+NO
+PARAMETER_UNKNOWN
+DEF
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_fig
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+slave:inst5|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+slave:inst6|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+slave:inst7|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+slave:inst8|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+slave:inst9|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+slave:inst11|lpm_compare0:inst3|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_fig
+# storage
+db|lab7.(36).cnf
+db|lab7.(36).cnf
+# case_insensitive
+# source_file
+db|cmpr_fig.tdf
+fa6b9aab13e7f65bce80db92fb1eec1d
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+slave:inst5|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+slave:inst6|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+slave:inst7|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+slave:inst8|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+slave:inst9|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+slave:inst11|lpm_compare0:inst3|lpm_compare:lpm_compare_component|cmpr_fig:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(40).cnf
+db|lab7.(40).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+4
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_n84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+master:inst3|lpm_constant:inst2
+slave:inst8|lpm_constant:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_constant
+# storage
+db|lab7.(42).cnf
+db|lab7.(42).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+5
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_o84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+master:inst10|lpm_constant:inst2
+slave:inst5|lpm_constant:inst10
+slave:inst9|lpm_constant:inst
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(5).cnf
+db|lab7.(5).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_m8j
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+datab7
+-1
+1
+datab6
+-1
+1
+datab5
+-1
+1
+datab4
+-1
+1
+datab3
+-1
+1
+datab0
+-1
+1
+datab2
+-1
+2
+datab1
+-1
+2
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode0
+# storage
+db|lab7.(14).cnf
+db|lab7.(14).cnf
+# case_insensitive
+# source_file
+lpm_decode0.tdf
+9f397e1afc0363fc4584e835179f9af
+7
+# used_port {
+eq4
+-1
+3
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_decode.inc
+10da69a8bbd590d66779e7a142f73790
+}
+# hierarchies {
+arbitr:inst4|lpm_decode0:inst18
+}
+# macro_sequence
+
+# end
+# entity
+lpm_decode
+# storage
+db|lab7.(17).cnf
+db|lab7.(17).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_decode.tdf
+bfce37ee9af3768dda7316c867798b
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_DECODES
+8
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+decode_u7f
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+eq4
+-1
+3
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_decode0:inst18|lpm_decode:lpm_decode_component
+}
+# macro_sequence
+
+# end
+# entity
+decode_u7f
+# storage
+db|lab7.(20).cnf
+db|lab7.(20).cnf
+# case_insensitive
+# source_file
+db|decode_u7f.tdf
+b5bad222622d6d559cbdfde42293dc
+7
+# used_port {
+eq7
+-1
+3
+eq6
+-1
+3
+eq5
+-1
+3
+eq4
+-1
+3
+eq3
+-1
+3
+eq2
+-1
+3
+eq1
+-1
+3
+eq0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_decode0:inst18|lpm_decode:lpm_decode_component|decode_u7f:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(31).cnf
+db|lab7.(31).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+4
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(43).cnf
+db|lab7.(43).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+4
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_274
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_constant:inst7
+arbitr:inst4|lpm_constant:inst47
+arbitr:inst4|lpm_constant:inst59
+arbitr:inst4|lpm_constant:inst60
+arbitr:inst4|lpm_constant:inst69
+arbitr:inst4|lpm_constant:inst74
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare4
+# storage
+db|lab7.(44).cnf
+db|lab7.(44).cnf
+# case_insensitive
+# source_file
+lpm_compare4.tdf
+d975ca4576b27dd5727964fa7e3ae4a
+7
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+arbitr:inst4|lpm_compare4:inst58
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(45).cnf
+db|lab7.(45).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_qni
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+datab7
+-1
+1
+datab6
+-1
+1
+datab5
+-1
+1
+datab4
+-1
+1
+datab3
+-1
+1
+datab2
+-1
+1
+datab1
+-1
+1
+datab0
+-1
+1
+}
+# hierarchies {
+arbitr:inst4|lpm_compare4:inst58|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_qni
+# storage
+db|lab7.(46).cnf
+db|lab7.(46).cnf
+# case_insensitive
+# source_file
+db|cmpr_qni.tdf
+685c933fb7396dee6926cba7cb7f6636
+7
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_compare4:inst58|lpm_compare:lpm_compare_component|cmpr_qni:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter2
+# storage
+db|lab7.(47).cnf
+db|lab7.(47).cnf
+# case_insensitive
+# source_file
+lpm_counter2.tdf
+8a1a4ad1de33d48c3ca29f56b52e0f
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+cnt_en
+-1
+3
+clock
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# hierarchies {
+arbitr:inst4|lpm_counter2:inst57
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter
+# storage
+db|lab7.(48).cnf
+db|lab7.(48).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_counter.tdf
+ea80917e5f6a67b6043b433538e1f4b
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+UP
+PARAMETER_UNKNOWN
+USR
+LPM_MODULUS
+0
+PARAMETER_UNKNOWN
+DEF
+LPM_AVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_PORT_UPDOWN
+PORT_UNUSED
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+NOT_GATE_PUSH_BACK
+ON
+NOT_GATE_PUSH_BACK
+USR
+CARRY_CNT_EN
+SMART
+PARAMETER_UNKNOWN
+DEF
+LABWIDE_SCLR
+ON
+PARAMETER_UNKNOWN
+DEF
+USE_NEW_VERSION
+TRUE
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+cntr_lai
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+cnt_en
+-1
+3
+clock
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_counter2:inst57|lpm_counter:lpm_counter_component
+}
+# macro_sequence
+
+# end
+# entity
+cntr_lai
+# storage
+db|lab7.(49).cnf
+db|lab7.(49).cnf
+# case_insensitive
+# source_file
+db|cntr_lai.tdf
+8e68e3274a2c636a6f8644d683465882
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+cnt_en
+-1
+3
+clock
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_counter2:inst57|lpm_counter:lpm_counter_component|cntr_lai:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_mux0
+# storage
+db|lab7.(50).cnf
+db|lab7.(50).cnf
+# case_insensitive
+# source_file
+lpm_mux0.tdf
+a7599c4bd1d5865bae1fed9030473f30
+7
+# used_port {
+sel2
+-1
+3
+sel1
+-1
+3
+sel0
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data4x2
+-1
+3
+data4x1
+-1
+3
+data4x0
+-1
+3
+data3x2
+-1
+3
+data3x1
+-1
+3
+data3x0
+-1
+3
+data2x2
+-1
+3
+data2x1
+-1
+3
+data2x0
+-1
+3
+data1x2
+-1
+3
+data1x1
+-1
+3
+data1x0
+-1
+3
+data0x2
+-1
+3
+data0x1
+-1
+3
+data0x0
+-1
+3
+}
+# include_file {
+lpm_mux.inc
+dd87bed9959d6126db09970164b7ba6
+}
+# hierarchies {
+arbitr:inst4|lpm_mux0:inst6
+}
+# macro_sequence
+
+# end
+# entity
+lpm_mux
+# storage
+db|lab7.(51).cnf
+db|lab7.(51).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_mux.tdf
+6d934745c6425cfea49663777ccdec
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_SIZE
+5
+PARAMETER_UNKNOWN
+USR
+LPM_WIDTHS
+3
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+mux_unc
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+sel2
+-1
+3
+sel1
+-1
+3
+sel0
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data4_2
+-1
+3
+data4_1
+-1
+3
+data4_0
+-1
+3
+data3_2
+-1
+3
+data3_1
+-1
+3
+data3_0
+-1
+3
+data2_2
+-1
+3
+data2_1
+-1
+3
+data2_0
+-1
+3
+data1_2
+-1
+3
+data1_1
+-1
+3
+data1_0
+-1
+3
+data0_2
+-1
+3
+data0_1
+-1
+3
+data0_0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_mux0:inst6|lpm_mux:lpm_mux_component
+}
+# macro_sequence
+
+# end
+# entity
+mux_unc
+# storage
+db|lab7.(52).cnf
+db|lab7.(52).cnf
+# case_insensitive
+# source_file
+db|mux_unc.tdf
+949647fb4c4308a5be1189b2c6ae6
+7
+# used_port {
+sel2
+-1
+3
+sel1
+-1
+3
+sel0
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data9
+-1
+3
+data8
+-1
+3
+data7
+-1
+3
+data6
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data14
+-1
+3
+data13
+-1
+3
+data12
+-1
+3
+data11
+-1
+3
+data10
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_mux0:inst6|lpm_mux:lpm_mux_component|mux_unc:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(53).cnf
+db|lab7.(53).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+0
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_174
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_constant:inst45
+arbitr:inst4|lpm_constant:inst51
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(54).cnf
+db|lab7.(54).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+1
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_374
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_constant:inst44
+arbitr:inst4|lpm_constant:inst50
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(55).cnf
+db|lab7.(55).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+2
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_474
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_dff5:inst5|lpm_ff:lpm_ff_component|lpm_constant:ac
+arbitr:inst4|lpm_constant:inst43
+arbitr:inst4|lpm_constant:inst49
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(56).cnf
+db|lab7.(56).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+3
+PARAMETER_UNKNOWN
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_574
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_constant:inst8
+arbitr:inst4|lpm_constant:inst48
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri0
+# storage
+db|lab7.(57).cnf
+db|lab7.(57).cnf
+# case_insensitive
+# source_file
+lpm_bustri0.tdf
+8c48b5f264e57b43986c1d468e7c709b
+7
+# used_port {
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# hierarchies {
+arbitr:inst4|lpm_bustri0:inst52
+arbitr:inst4|lpm_bustri0:inst53
+arbitr:inst4|lpm_bustri0:inst54
+arbitr:inst4|lpm_bustri0:inst55
+arbitr:inst4|lpm_bustri0:inst56
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri
+# storage
+db|lab7.(58).cnf
+db|lab7.(58).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_bustri.tdf
+9e81b53c45b3aeaef540b95aa6d11233
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+tridata2
+-1
+3
+tridata1
+-1
+3
+tridata0
+-1
+3
+enabledt
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_bustri0:inst52|lpm_bustri:lpm_bustri_component
+arbitr:inst4|lpm_bustri0:inst53|lpm_bustri:lpm_bustri_component
+arbitr:inst4|lpm_bustri0:inst54|lpm_bustri:lpm_bustri_component
+arbitr:inst4|lpm_bustri0:inst55|lpm_bustri:lpm_bustri_component
+arbitr:inst4|lpm_bustri0:inst56|lpm_bustri:lpm_bustri_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff4
+# storage
+db|lab7.(59).cnf
+db|lab7.(59).cnf
+# case_insensitive
+# source_file
+lpm_dff4.tdf
+2bebb32aeff8db705ca46c83ac05942
+7
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(60).cnf
+db|lab7.(60).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+3
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_mux1
+# storage
+db|lab7.(61).cnf
+db|lab7.(61).cnf
+# case_insensitive
+# source_file
+lpm_mux1.tdf
+8c3e040739aae9f6acbc7de43dc1834
+7
+# used_port {
+sel
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data1x2
+-1
+3
+data1x1
+-1
+3
+data1x0
+-1
+3
+data0x2
+-1
+3
+data0x1
+-1
+3
+data0x0
+-1
+3
+}
+# include_file {
+lpm_mux.inc
+dd87bed9959d6126db09970164b7ba6
+}
+# hierarchies {
+arbitr:inst4|lpm_mux1:inst61
+arbitr:inst4|lpm_mux1:inst62
+arbitr:inst4|lpm_mux1:inst67
+arbitr:inst4|lpm_mux1:inst72
+}
+# macro_sequence
+
+# end
+# entity
+lpm_mux
+# storage
+db|lab7.(62).cnf
+db|lab7.(62).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_mux.tdf
+6d934745c6425cfea49663777ccdec
+7
+# user_parameter {
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_SIZE
+2
+PARAMETER_UNKNOWN
+USR
+LPM_WIDTHS
+1
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+mux_pnc
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+sel0
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data1_2
+-1
+3
+data1_1
+-1
+3
+data1_0
+-1
+3
+data0_2
+-1
+3
+data0_1
+-1
+3
+data0_0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_mux1:inst61|lpm_mux:lpm_mux_component
+arbitr:inst4|lpm_mux1:inst62|lpm_mux:lpm_mux_component
+arbitr:inst4|lpm_mux1:inst67|lpm_mux:lpm_mux_component
+arbitr:inst4|lpm_mux1:inst72|lpm_mux:lpm_mux_component
+}
+# macro_sequence
+
+# end
+# entity
+mux_pnc
+# storage
+db|lab7.(63).cnf
+db|lab7.(63).cnf
+# case_insensitive
+# source_file
+db|mux_pnc.tdf
+6910c746931295de39c17649606f8df9
+7
+# used_port {
+sel0
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+data5
+-1
+3
+data4
+-1
+3
+data3
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_mux1:inst61|lpm_mux:lpm_mux_component|mux_pnc:auto_generated
+arbitr:inst4|lpm_mux1:inst62|lpm_mux:lpm_mux_component|mux_pnc:auto_generated
+arbitr:inst4|lpm_mux1:inst67|lpm_mux:lpm_mux_component|mux_pnc:auto_generated
+arbitr:inst4|lpm_mux1:inst72|lpm_mux:lpm_mux_component|mux_pnc:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(65).cnf
+db|lab7.(65).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+3
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_lni
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+datab2
+-1
+1
+datab1
+-1
+1
+datab0
+-1
+1
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_lni
+# storage
+db|lab7.(66).cnf
+db|lab7.(66).cnf
+# case_insensitive
+# source_file
+db|cmpr_lni.tdf
+acfdc192c5141bda721f36b2cf4e37b
+7
+# used_port {
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_add_sub0
+# storage
+db|lab7.(67).cnf
+db|lab7.(67).cnf
+# case_insensitive
+# source_file
+lpm_add_sub0.tdf
+3b996326c8b795526d283e9b2ac2d46d
+7
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+}
+# include_file {
+lpm_add_sub.inc
+144a73b61081a2a03554ff5acc5e8842
+}
+# hierarchies {
+arbitr:inst4|lpm_add_sub0:inst64
+arbitr:inst4|lpm_add_sub0:inst65
+arbitr:inst4|lpm_add_sub0:inst68
+arbitr:inst4|lpm_add_sub0:inst73
+}
+# macro_sequence
+
+# end
+# entity
+lpm_add_sub
+# storage
+db|lab7.(68).cnf
+db|lab7.(68).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_add_sub.tdf
+48629daa7d9afedc175e3e79ef6f21
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_DIRECTION
+SUB
+PARAMETER_UNKNOWN
+USR
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+MAXIMIZE_SPEED
+5
+PARAMETER_UNKNOWN
+DEF
+REGISTERED_AT_END
+0
+PARAMETER_UNKNOWN
+DEF
+OPTIMIZE_FOR_SPEED
+5
+PARAMETER_UNKNOWN
+USR
+USE_CS_BUFFERS
+1
+PARAMETER_UNKNOWN
+DEF
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+USE_WYS
+OFF
+PARAMETER_UNKNOWN
+DEF
+STYLE
+FAST
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+add_sub_uph
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+datab2
+-1
+1
+datab1
+-1
+1
+datab0
+-1
+2
+}
+# hierarchies {
+arbitr:inst4|lpm_add_sub0:inst64|lpm_add_sub:lpm_add_sub_component
+arbitr:inst4|lpm_add_sub0:inst65|lpm_add_sub:lpm_add_sub_component
+arbitr:inst4|lpm_add_sub0:inst68|lpm_add_sub:lpm_add_sub_component
+arbitr:inst4|lpm_add_sub0:inst73|lpm_add_sub:lpm_add_sub_component
+}
+# macro_sequence
+
+# end
+# entity
+add_sub_uph
+# storage
+db|lab7.(69).cnf
+db|lab7.(69).cnf
+# case_insensitive
+# source_file
+db|add_sub_uph.tdf
+adc1824c546d88842db8ac3a4d57f95
+7
+# used_port {
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_add_sub0:inst64|lpm_add_sub:lpm_add_sub_component|add_sub_uph:auto_generated
+arbitr:inst4|lpm_add_sub0:inst65|lpm_add_sub:lpm_add_sub_component|add_sub_uph:auto_generated
+arbitr:inst4|lpm_add_sub0:inst68|lpm_add_sub:lpm_add_sub_component|add_sub_uph:auto_generated
+arbitr:inst4|lpm_add_sub0:inst73|lpm_add_sub:lpm_add_sub_component|add_sub_uph:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff1
+# storage
+db|lab7.(70).cnf
+db|lab7.(70).cnf
+# case_insensitive
+# source_file
+lpm_dff1.tdf
+e77297f23caad9c72ce33483665784e
+7
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(71).cnf
+db|lab7.(71).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+2
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_dff5:inst5|lpm_ff:lpm_ff_component
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff3
+# storage
+db|lab7.(72).cnf
+db|lab7.(72).cnf
+# case_insensitive
+# source_file
+lpm_dff3.tdf
+d312a620120b511be429c1587a1961
+7
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(73).cnf
+db|lab7.(73).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+1
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff2
+# storage
+db|lab7.(74).cnf
+db|lab7.(74).cnf
+# case_insensitive
+# source_file
+lpm_dff2.tdf
+73d707798c0261abfdff97241acb81a
+7
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# macro_sequence
+
+# end
+# entity
+lpm_ff
+# storage
+db|lab7.(75).cnf
+db|lab7.(75).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_ff.tdf
+46b042d3fd5eb2f17a9dfd3891afd1a
+7
+# user_parameter {
+LPM_WIDTH
+3
+PARAMETER_UNKNOWN
+USR
+LPM_AVALUE
+0
+PARAMETER_UNKNOWN
+USR
+LPM_SVALUE
+UNUSED
+PARAMETER_UNKNOWN
+DEF
+LPM_FFTYPE
+DFF
+PARAMETER_UNKNOWN
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+NOTHING
+PARAMETER_UNKNOWN
+DEF
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# macro_sequence
+
+# end
+# entity
+lpm_bustri0
+# storage
+db|lab7.(76).cnf
+db|lab7.(76).cnf
+# case_insensitive
+# source_file
+lpm_bustri0.tdf
+8c48b5f264e57b43986c1d468e7c709b
+7
+# include_file {
+lpm_bustri.inc
+e542f5adf6af653bd181242b9785544
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare3
+# storage
+db|lab7.(2).cnf
+db|lab7.(2).cnf
+# case_insensitive
+# source_file
+lpm_compare3.tdf
+61276df6a1261ade22eec6cc67a48
+7
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+arbitr:inst4|lpm_compare3:inst16
+}
+# macro_sequence
+
+# end
+# entity
+arbitr
+# storage
+db|lab7.(11).cnf
+db|lab7.(11).cnf
+# case_insensitive
+# source_file
+arbitr.bdf
+ced09364f30ab6b78f4c06cfe96778d
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+arbitr:inst4
+}
+# macro_sequence
+
+# end
+# entity
+lpm_dff5
+# storage
+db|lab7.(29).cnf
+db|lab7.(29).cnf
+# case_insensitive
+# source_file
+lpm_dff5.tdf
+3afc35b1fba86f46cd1d7f5b5b32e1f1
+7
+# used_port {
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+data2
+-1
+3
+data1
+-1
+3
+data0
+-1
+3
+clock
+-1
+3
+aset
+-1
+3
+}
+# include_file {
+lpm_ff.inc
+5b1f18ec4f969a147b22e8c42bf962ac
+}
+# hierarchies {
+arbitr:inst4|lpm_dff5:inst5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare5
+# storage
+db|lab7.(64).cnf
+db|lab7.(64).cnf
+# case_insensitive
+# source_file
+lpm_compare5.tdf
+6b8f6e27f3bf8b30b642ef5aca61676
+7
+# used_port {
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+arbitr:inst4|lpm_compare5:inst63
+arbitr:inst4|lpm_compare5:inst137
+arbitr:inst4|lpm_compare5:inst139
+arbitr:inst4|lpm_compare5:inst141
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(77).cnf
+db|lab7.(77).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+3
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+SIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_igi
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+datab2
+-1
+1
+datab1
+-1
+1
+datab0
+-1
+1
+}
+# hierarchies {
+arbitr:inst4|lpm_compare5:inst63|lpm_compare:lpm_compare_component
+arbitr:inst4|lpm_compare5:inst137|lpm_compare:lpm_compare_component
+arbitr:inst4|lpm_compare5:inst139|lpm_compare:lpm_compare_component
+arbitr:inst4|lpm_compare5:inst141|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_igi
+# storage
+db|lab7.(78).cnf
+db|lab7.(78).cnf
+# case_insensitive
+# source_file
+db|cmpr_igi.tdf
+4dc8af41a0ccb2aecc495122caa11
+7
+# used_port {
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+arbitr:inst4|lpm_compare5:inst63|lpm_compare:lpm_compare_component|cmpr_igi:auto_generated
+arbitr:inst4|lpm_compare5:inst137|lpm_compare:lpm_compare_component|cmpr_igi:auto_generated
+arbitr:inst4|lpm_compare5:inst139|lpm_compare:lpm_compare_component|cmpr_igi:auto_generated
+arbitr:inst4|lpm_compare5:inst141|lpm_compare:lpm_compare_component|cmpr_igi:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare9
+# storage
+db|lab7.(33).cnf
+db|lab7.(33).cnf
+# case_insensitive
+# source_file
+lpm_compare9.tdf
+a969d1bdd8942967724c123c99ced4
+7
+# used_port {
+datab0
+-1
+3
+dataa0
+-1
+3
+aneb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+master:inst|lpm_compare9:inst5
+master:inst1|lpm_compare9:inst5
+master:inst2|lpm_compare9:inst5
+master:inst3|lpm_compare9:inst5
+master:inst10|lpm_compare9:inst5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(37).cnf
+db|lab7.(37).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+1
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+NO
+PARAMETER_UNKNOWN
+DEF
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_mlg
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+datab0
+-1
+3
+dataa0
+-1
+3
+aneb
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_compare9:inst5|lpm_compare:lpm_compare_component
+master:inst1|lpm_compare9:inst5|lpm_compare:lpm_compare_component
+master:inst2|lpm_compare9:inst5|lpm_compare:lpm_compare_component
+master:inst3|lpm_compare9:inst5|lpm_compare:lpm_compare_component
+master:inst10|lpm_compare9:inst5|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_mlg
+# storage
+db|lab7.(38).cnf
+db|lab7.(38).cnf
+# case_insensitive
+# source_file
+db|cmpr_mlg.tdf
+edc367319097258b7232f97a90f75c3c
+7
+# used_port {
+datab0
+-1
+3
+dataa0
+-1
+3
+aneb
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_compare9:inst5|lpm_compare:lpm_compare_component|cmpr_mlg:auto_generated
+master:inst1|lpm_compare9:inst5|lpm_compare:lpm_compare_component|cmpr_mlg:auto_generated
+master:inst2|lpm_compare9:inst5|lpm_compare:lpm_compare_component|cmpr_mlg:auto_generated
+master:inst3|lpm_compare9:inst5|lpm_compare:lpm_compare_component|cmpr_mlg:auto_generated
+master:inst10|lpm_compare9:inst5|lpm_compare:lpm_compare_component|cmpr_mlg:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare10
+# storage
+db|lab7.(39).cnf
+db|lab7.(39).cnf
+# case_insensitive
+# source_file
+lpm_compare10.tdf
+5a85235bd7c39affc16c546f43186
+7
+# used_port {
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+master:inst|lpm_compare10:inst6
+master:inst1|lpm_compare10:inst6
+master:inst2|lpm_compare10:inst6
+master:inst3|lpm_compare10:inst6
+master:inst10|lpm_compare10:inst6
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(41).cnf
+db|lab7.(41).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+1
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_jni
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa0
+-1
+3
+aeb
+-1
+3
+datab0
+-1
+1
+}
+# hierarchies {
+master:inst|lpm_compare10:inst6|lpm_compare:lpm_compare_component
+master:inst1|lpm_compare10:inst6|lpm_compare:lpm_compare_component
+master:inst2|lpm_compare10:inst6|lpm_compare:lpm_compare_component
+master:inst3|lpm_compare10:inst6|lpm_compare:lpm_compare_component
+master:inst10|lpm_compare10:inst6|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_jni
+# storage
+db|lab7.(79).cnf
+db|lab7.(79).cnf
+# case_insensitive
+# source_file
+db|cmpr_jni.tdf
+6c70d8e0fa9bede4d1b4a77821fbe90
+7
+# used_port {
+dataa0
+-1
+3
+aeb
+-1
+3
+}
+# hierarchies {
+master:inst|lpm_compare10:inst6|lpm_compare:lpm_compare_component|cmpr_jni:auto_generated
+master:inst1|lpm_compare10:inst6|lpm_compare:lpm_compare_component|cmpr_jni:auto_generated
+master:inst2|lpm_compare10:inst6|lpm_compare:lpm_compare_component|cmpr_jni:auto_generated
+master:inst3|lpm_compare10:inst6|lpm_compare:lpm_compare_component|cmpr_jni:auto_generated
+master:inst10|lpm_compare10:inst6|lpm_compare:lpm_compare_component|cmpr_jni:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(84).cnf
+db|lab7.(84).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+5
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+1
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst5
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare11
+# storage
+db|lab7.(85).cnf
+db|lab7.(85).cnf
+# case_insensitive
+# source_file
+lpm_compare11.tdf
+d4a96efb23ea17b2a3b586618da268
+7
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+ageb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+slave:inst5|lpm_compare11:inst8
+slave:inst6|lpm_compare11:inst8
+slave:inst7|lpm_compare11:inst8
+slave:inst8|lpm_compare11:inst8
+slave:inst9|lpm_compare11:inst8
+slave:inst11|lpm_compare11:inst8
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(86).cnf
+db|lab7.(86).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+YES
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_tbj
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+ageb
+-1
+3
+datab7
+-1
+1
+datab6
+-1
+1
+datab5
+-1
+1
+datab4
+-1
+1
+datab3
+-1
+1
+datab2
+-1
+1
+datab1
+-1
+1
+datab0
+-1
+2
+}
+# hierarchies {
+slave:inst5|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+slave:inst6|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+slave:inst7|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+slave:inst8|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+slave:inst9|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+slave:inst11|lpm_compare11:inst8|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_tbj
+# storage
+db|lab7.(87).cnf
+db|lab7.(87).cnf
+# case_insensitive
+# source_file
+db|cmpr_tbj.tdf
+a0892082725f96e0f9e9b8b62c9de3a
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+ageb
+-1
+3
+}
+# hierarchies {
+slave:inst5|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+slave:inst6|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+slave:inst7|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+slave:inst8|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+slave:inst9|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+slave:inst11|lpm_compare11:inst8|lpm_compare:lpm_compare_component|cmpr_tbj:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+lpm_counter3
+# storage
+db|lab7.(88).cnf
+db|lab7.(88).cnf
+# case_insensitive
+# source_file
+lpm_counter3.tdf
+79d4624735aa5c5a60cf6d2e23d8d3
+7
+# used_port {
+q7
+-1
+3
+q6
+-1
+3
+q5
+-1
+3
+q4
+-1
+3
+q3
+-1
+3
+q2
+-1
+3
+q1
+-1
+3
+q0
+-1
+3
+clock
+-1
+3
+aclr
+-1
+3
+}
+# include_file {
+lpm_counter.inc
+c5cfeeabc5f2ab60b3453f6abbc42b41
+}
+# hierarchies {
+slave:inst5|lpm_counter3:inst6
+slave:inst6|lpm_counter3:inst6
+slave:inst7|lpm_counter3:inst6
+slave:inst8|lpm_counter3:inst6
+slave:inst9|lpm_counter3:inst6
+slave:inst11|lpm_counter3:inst6
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare12
+# storage
+db|lab7.(89).cnf
+db|lab7.(89).cnf
+# case_insensitive
+# source_file
+lpm_compare12.tdf
+1243c82887630dd1976f342513d0f4
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aleb
+-1
+3
+}
+# include_file {
+lpm_compare.inc
+bbd3e8c93afb7320934629e5fb11566
+}
+# hierarchies {
+slave:inst5|lpm_compare12:inst9
+slave:inst6|lpm_compare12:inst9
+slave:inst7|lpm_compare12:inst9
+slave:inst8|lpm_compare12:inst9
+slave:inst9|lpm_compare12:inst9
+slave:inst11|lpm_compare12:inst9
+}
+# macro_sequence
+
+# end
+# entity
+lpm_compare
+# storage
+db|lab7.(90).cnf
+db|lab7.(90).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_compare.tdf
+c970ec48c9d7d7f713d7075c8e1a6b2
+7
+# user_parameter {
+lpm_width
+8
+PARAMETER_UNKNOWN
+USR
+LPM_REPRESENTATION
+UNSIGNED
+PARAMETER_UNKNOWN
+USR
+LPM_PIPELINE
+0
+PARAMETER_UNKNOWN
+DEF
+CHAIN_SIZE
+8
+PARAMETER_UNKNOWN
+DEF
+ONE_INPUT_IS_CONSTANT
+NO
+PARAMETER_UNKNOWN
+DEF
+CARRY_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CASCADE_CHAIN
+MANUAL
+PARAMETER_UNKNOWN
+USR
+CARRY_CHAIN_LENGTH
+48
+CARRY_CHAIN_LENGTH
+USR
+CASCADE_CHAIN_LENGTH
+2
+CASCADE_CHAIN_LENGTH
+USR
+DEVICE_FAMILY
+Stratix II
+PARAMETER_UNKNOWN
+USR
+CBXI_PARAMETER
+cmpr_rlg
+PARAMETER_UNKNOWN
+USR
+AUTO_CARRY_CHAINS
+ON
+AUTO_CARRY
+USR
+IGNORE_CARRY_BUFFERS
+OFF
+IGNORE_CARRY
+USR
+AUTO_CASCADE_CHAINS
+ON
+AUTO_CASCADE
+USR
+IGNORE_CASCADE_BUFFERS
+OFF
+IGNORE_CASCADE
+USR
+}
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aleb
+-1
+3
+}
+# hierarchies {
+slave:inst5|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+slave:inst6|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+slave:inst7|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+slave:inst8|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+slave:inst9|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+slave:inst11|lpm_compare12:inst9|lpm_compare:lpm_compare_component
+}
+# macro_sequence
+
+# end
+# entity
+cmpr_rlg
+# storage
+db|lab7.(91).cnf
+db|lab7.(91).cnf
+# case_insensitive
+# source_file
+db|cmpr_rlg.tdf
+a2d4fe89c2f888f0cd9bc237552be69
+7
+# used_port {
+datab7
+-1
+3
+datab6
+-1
+3
+datab5
+-1
+3
+datab4
+-1
+3
+datab3
+-1
+3
+datab2
+-1
+3
+datab1
+-1
+3
+datab0
+-1
+3
+dataa7
+-1
+3
+dataa6
+-1
+3
+dataa5
+-1
+3
+dataa4
+-1
+3
+dataa3
+-1
+3
+dataa2
+-1
+3
+dataa1
+-1
+3
+dataa0
+-1
+3
+aleb
+-1
+3
+}
+# hierarchies {
+slave:inst5|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+slave:inst6|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+slave:inst7|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+slave:inst8|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+slave:inst9|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+slave:inst11|lpm_compare12:inst9|lpm_compare:lpm_compare_component|cmpr_rlg:auto_generated
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(92).cnf
+db|lab7.(92).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+6
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+2
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst6
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(93).cnf
+db|lab7.(93).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+6
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_p84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+slave:inst6|lpm_constant:inst10
+slave:inst9|lpm_constant:inst10
+slave:inst11|lpm_constant:inst
+slave:inst11|lpm_constant:inst10
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(94).cnf
+db|lab7.(94).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+7
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+3
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst7
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(95).cnf
+db|lab7.(95).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+7
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_q84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+slave:inst7|lpm_constant:inst10
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(96).cnf
+db|lab7.(96).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+8
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+4
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst8
+}
+# macro_sequence
+
+# end
+# entity
+LPM_CONSTANT
+# storage
+db|lab7.(97).cnf
+db|lab7.(97).cnf
+# case_insensitive
+# source_file
+|altera|91|quartus|libraries|megafunctions|lpm_constant.tdf
+eb6dfbf4944a55f9ca719d52154e40e2
+7
+# user_parameter {
+LPM_WIDTH
+8
+PARAMETER_UNKNOWN
+USR
+LPM_CVALUE
+8
+PARAMETER_SIGNED_DEC
+USR
+ENABLE_RUNTIME_MOD
+NO
+PARAMETER_UNKNOWN
+DEF
+CBXI_PARAMETER
+lpm_constant_r84
+PARAMETER_UNKNOWN
+USR
+}
+# used_port {
+result7
+-1
+3
+result6
+-1
+3
+result5
+-1
+3
+result4
+-1
+3
+result3
+-1
+3
+result2
+-1
+3
+result1
+-1
+3
+result0
+-1
+3
+}
+# hierarchies {
+slave:inst8|lpm_constant:inst10
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(98).cnf
+db|lab7.(98).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+6
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+5
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst9
+}
+# macro_sequence
+
+# end
+# entity
+slave
+# storage
+db|lab7.(99).cnf
+db|lab7.(99).cnf
+# case_insensitive
+# source_file
+slave.bdf
+86fbcc4549bf1b2376c601c45949939
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+DELAY
+6
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+6
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+slave:inst11
+}
+# macro_sequence
+
+# end
+# entity
+master
+# storage
+db|lab7.(1).cnf
+db|lab7.(1).cnf
+# case_insensitive
+# source_file
+master.bdf
+774ab9d45677e58f2ce1031246b61
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+MASTERNUM
+1
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+1
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+master:inst
+}
+# macro_sequence
+
+# end
+# entity
+master
+# storage
+db|lab7.(80).cnf
+db|lab7.(80).cnf
+# case_insensitive
+# source_file
+master.bdf
+774ab9d45677e58f2ce1031246b61
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+MASTERNUM
+2
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+2
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+master:inst1
+}
+# macro_sequence
+
+# end
+# entity
+master
+# storage
+db|lab7.(81).cnf
+db|lab7.(81).cnf
+# case_insensitive
+# source_file
+master.bdf
+774ab9d45677e58f2ce1031246b61
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+MASTERNUM
+3
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+3
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+master:inst2
+}
+# macro_sequence
+
+# end
+# entity
+master
+# storage
+db|lab7.(82).cnf
+db|lab7.(82).cnf
+# case_insensitive
+# source_file
+master.bdf
+774ab9d45677e58f2ce1031246b61
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+MASTERNUM
+4
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+1
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+master:inst3
+}
+# macro_sequence
+
+# end
+# entity
+master
+# storage
+db|lab7.(83).cnf
+db|lab7.(83).cnf
+# case_insensitive
+# source_file
+master.bdf
+774ab9d45677e58f2ce1031246b61
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# user_parameter {
+MASTERNUM
+5
+PARAMETER_UNKNOWN
+USR
+SLAVENUM
+2
+PARAMETER_UNKNOWN
+USR
+}
+# hierarchies {
+master:inst10
+}
+# macro_sequence
+
+# end
+# entity
+lab7
+# storage
+db|lab7.(0).cnf
+db|lab7.(0).cnf
+# case_insensitive
+# source_file
+lab7.bdf
+6ed961bb5933e9d5b8bb8874d7a0ee6c
+26
+# internal_option {
+BLOCK_DESIGN_NAMING
+AUTO
+}
+# hierarchies {
+|
+}
+# macro_sequence
+
+# end
+# complete
+

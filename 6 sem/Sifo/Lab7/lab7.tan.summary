@@ -1,0 +1,66 @@
+--------------------------------------------------------------------------------------
+Timing Analyzer Summary
+--------------------------------------------------------------------------------------
+
+Type           : Worst-case tsu
+Slack          : N/A
+Required Time  : None
+Actual Time    : 3.501 ns
+From           : REQ[4]
+To             : master:inst10|inst14
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Worst-case tco
+Slack          : N/A
+Required Time  : None
+Actual Time    : 13.173 ns
+From           : arbitr:inst4|lpm_dff5:inst5|lpm_ff:lpm_ff_component|dffs[1]
+To             : PR2[1]
+From Clock     : clk
+To Clock       : --
+Failed Paths   : 0
+
+Type           : Worst-case th
+Slack          : N/A
+Required Time  : None
+Actual Time    : -2.558 ns
+From           : REQ[1]
+To             : master:inst1|inst14
+From Clock     : --
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Setup: 'clk'
+Slack          : N/A
+Required Time  : None
+Actual Time    : 143.39 MHz ( period = 6.974 ns )
+From           : arbitr:inst4|lpm_dff5:inst5|lpm_ff:lpm_ff_component|dffs[0]
+To             : master:inst2|inst18
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 0
+
+Type           : Clock Hold: 'clk'
+Slack          : Not operational: Clock Skew > Data Delay
+Required Time  : None
+Actual Time    : N/A
+From           : master:inst10|inst14
+To             : arbitr:inst4|lpm_dff5:inst5|lpm_ff:lpm_ff_component|dffs[2]
+From Clock     : clk
+To Clock       : clk
+Failed Paths   : 278
+
+Type           : Total number of failed paths
+Slack          : 
+Required Time  : 
+Actual Time    : 
+From           : 
+To             : 
+From Clock     : 
+To Clock       : 
+Failed Paths   : 278
+
+--------------------------------------------------------------------------------------
+

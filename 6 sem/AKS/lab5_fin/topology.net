@@ -1,0 +1,241 @@
+autostart = False
+version = 0.8.7
+[127.0.0.1:7202]
+    workingdir = working
+    udp = 10201
+    [[7200]]
+        image = D:\AKS\GNS3\c7200-adventerprisek9-mz.152-4.M11.image
+        idlepc = 0x60189234
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R5.cfg
+        slot1 = PA-4E
+        e1/0 = R4 e1/0
+        e1/1 = R6 e1/1
+        e1/2 = R3 e1/0
+        x = -326.0
+        y = -258.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R6.cfg
+        slot1 = PA-4E
+        e1/0 = R4 e1/1
+        e1/1 = R5 e1/1
+        e1/2 = R7 e1/0
+        x = -321.0
+        y = 21.0
+        z = 1.0
+        hx = 5.65075759508
+        hy = -36.313708499
+[127.0.0.1:7203]
+    workingdir = working
+    udp = 10301
+    [[7200]]
+        image = D:\AKS\GNS3\c7200-adventerprisek9-mz.152-4.M11.image
+        idlepc = 0x60189234
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R7.cfg
+        slot1 = PA-4E
+        e1/0 = R6 e1/2
+        e1/1 = R1 e1/2
+        e1/2 = R2 e1/1
+        x = 4.0
+        y = 24.0
+        z = 1.0
+        hx = 21.5
+        hy = -25.0
+    [[ROUTER R8]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R8.cfg
+        slot1 = PA-4E
+        e1/0 = R2 e1/2
+        x = 331.0
+        y = -126.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = working
+    udp = 10001
+    [[7200]]
+        image = D:\AKS\GNS3\c7200-adventerprisek9-mz.152-4.M11.image
+        idlepc = 0x60189234
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R1.cfg
+        slot1 = PA-4E
+        e1/0 = R4 e1/2
+        e1/1 = R3 e1/1
+        e1/2 = R7 e1/1
+        x = -163.0
+        y = -125.0
+        z = 1.0
+        hx = 16.5
+        hy = -26.0
+    [[ROUTER R2]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R2.cfg
+        slot1 = PA-4E
+        e1/0 = R3 e1/2
+        e1/1 = R7 e1/2
+        e1/2 = R8 e1/0
+        x = 130.0
+        y = -125.0
+        z = 1.0
+        hx = 16.5
+        hy = -26.0
+[127.0.0.1:7201]
+    workingdir = working
+    udp = 10101
+    [[7200]]
+        image = D:\AKS\GNS3\c7200-adventerprisek9-mz.152-4.M11.image
+        idlepc = 0x60189234
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R4.cfg
+        slot1 = PA-4E
+        e1/0 = R5 e1/0
+        e1/1 = R6 e1/0
+        e1/2 = R1 e1/0
+        x = -455.0
+        y = -121.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R3.cfg
+        slot1 = PA-4E
+        e1/0 = R5 e1/2
+        e1/1 = R1 e1/1
+        e1/2 = R2 e1/0
+        x = -3.0
+        y = -260.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    workdir = working
+    [[NOTE 1]]
+        text = "e1/0"
+        x = -45.8903876432
+        y = 26.4396826313
+        interface = R8 e1/0
+    [[NOTE 2]]
+        text = "e1/2"
+        x = 75.2050361667
+        y = 38.3476536604
+        interface = R3 e1/2
+    [[NOTE 3]]
+        text = "e1/1"
+        x = 0.147761704703
+        y = 44.8195188159
+        interface = R3 e1/1
+    [[NOTE 4]]
+        text = "e1/0"
+        x = -50.813877497
+        y = 24.0730976719
+        interface = R3 e1/0
+    [[NOTE 5]]
+        text = "e1/2"
+        x = 72.999514678
+        y = 21.8029580558
+        interface = R2 e1/2
+    [[NOTE 6]]
+        text = "e1/0"
+        x = -47.4060462934
+        y = -16.5400418158
+        interface = R2 e1/0
+    [[NOTE 7]]
+        text = "e1/1"
+        x = 9.58188957384
+        y = 50.1779354747
+        interface = R2 e1/1
+    [[NOTE 8]]
+        text = "e1/1"
+        x = 72.216199326
+        y = -3.64794594064
+        interface = R1 e1/1
+    [[NOTE 9]]
+        text = "e1/2"
+        x = 40.3825122457
+        y = 64.7097061133
+        interface = R1 e1/2
+    [[NOTE 10]]
+        text = "e1/0"
+        x = -49.1142647734
+        y = 28.8976361808
+        interface = R1 e1/0
+    [[NOTE 11]]
+        text = "e1/2"
+        x = 70.5602460498
+        y = -13.2490032866
+        interface = R7 e1/2
+    [[NOTE 12]]
+        text = "e1/1"
+        x = -13.2525699308
+        y = -41.5173179579
+        interface = R7 e1/1
+    [[NOTE 13]]
+        text = "e1/0"
+        x = -38.3392276312
+        y = 29.7920435149
+        interface = R7 e1/0
+    [[NOTE 14]]
+        text = "e1/2"
+        x = 72.9838885719
+        y = 20.8648107346
+        interface = R6 e1/2
+    [[NOTE 15]]
+        text = "e1/1"
+        x = 49.3950827475
+        y = -27.895355007
+        interface = R6 e1/1
+    [[NOTE 16]]
+        text = "e1/0"
+        x = -43.9442315225
+        y = -4.97636923816
+        interface = R6 e1/0
+    [[NOTE 17]]
+        text = "e1/2"
+        x = 72.9732570635
+        y = 23.462436234
+        interface = R5 e1/2
+    [[NOTE 18]]
+        text = "e1/1"
+        x = 33.575480001
+        y = 61.9958600704
+        interface = R5 e1/1
+    [[NOTE 19]]
+        text = "e1/0"
+        x = -42.504478919
+        y = 27.7872346577
+        interface = R5 e1/0
+    [[NOTE 20]]
+        text = "e1/2"
+        x = 82.1731392764
+        y = 20.7592180687
+        interface = R4 e1/2
+    [[NOTE 21]]
+        text = "e1/1"
+        x = 35.698019498
+        y = 65.2398252054
+        interface = R4 e1/1
+    [[NOTE 22]]
+        text = "e1/0"
+        x = 35.3189270662
+        y = -47.7803983552
+        interface = R4 e1/0
